@@ -1,0 +1,32 @@
+window.PROJECTS = [
+  {
+    title: "PengYou",
+    tag: "ImagineHack 2024 \u00b7 1st Runner Up & Best Pitch",
+    desc: "A platform for people who want to improve their financial situation.",
+    tech: ["SvelteKit", "Tailwind", "TypeScript", "MongoDB"],
+    url: "https://pengyou.spimy.dev/",
+    image: "images/projects/pengyou.jpg",
+    c1: "#fbc02d",
+    c2: "#ff6d1b",
+  },
+  {
+    title: "BudgetBuddy",
+    tag: "Varsity Hackathon 2024 \u00b7 Top 15 Finalist",
+    desc: "A budgeting web app that works as a friendly financial companion.",
+    tech: ["SvelteKit", "Tailwind", "TypeScript", "Supabase"],
+    url: "https://budgetbuddy-six.vercel.app/",
+    image: "images/projects/budgetbuddy.jpg",
+    c1: "#20009e",
+    c2: "#4d8aff",
+  },
+  {
+    title: "AccessAbility",
+    tag: "KitaHack 2024 \u00b7 Top 10 Finalist",
+    desc: "A platform for the disabled community, built by Team Yams.",
+    tech: ["SvelteKit", "Tailwind", "TypeScript", "Supabase"],
+    url: "https://accessability.app/",
+    image: "images/projects/accessability.jpg",
+    c1: "#267fff",
+    c2: "#5bff89",
+  },
+];

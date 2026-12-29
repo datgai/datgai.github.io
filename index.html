@@ -1,454 +1,464 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Alex Chee Kai Hong | Portfolio</title>
+    <meta
+      name="description"
+      content="Alex Chee Kai Hong: full-stack developer and Tech Consultant at EY, building cloud and web products."
+    />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Sora:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="bar"></div>
+    <!-- ===== NAVIGATION ===== -->
+    <nav>
+      <div class="wrap">
+        <a class="logo" href="#top">alex<span class="grad">.</span>dev</a>
+        <div class="links">
+          <a href="#experience">Experience</a><a href="#projects">Projects</a
+          ><a href="#skills">Skills</a><a href="#about">About</a
+          ><a href="#contact">Contact</a>
+        </div>
+      </div>
+    </nav>
 
-<head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Alex Chee's Portfolio</title>
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-                rel="stylesheet">
-        <link rel="stylesheet" href="style.css">
-</head>
+    <!-- ===== HERO ===== -->
+    <header class="hero" id="top">
+      <canvas id="stage" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <p class="eyebrow">Tech Consultant @ EY · Malaysia</p>
+        <h1>Alex<br /><span class="grad">Chee</span></h1>
+        <p
+          class="typing"
+          aria-label="I am a full-stack developer, an Azure-certified engineer, a hackathon finalist, a CTF player, a unicorn enthusiast"
+        >
+          <span aria-hidden="true"
+            >I am <span class="grad" id="typed"></span
+            ><span class="caret"></span
+          ></span>
+        </p>
+        <p class="pitch">
+          I build full-stack and cloud products, from enterprise tax platforms
+          to hackathon apps for fintech and accessibility.
+        </p>
+        <div class="btns">
+          <a class="btn primary" href="#projects">See my work</a
+          ><a class="btn" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </header>
 
-<body>
-        <section class="intro-section">
-                <!-- <div class="intro">Hello There!</div> -->
-                <div class="intro">
-                        <div class="intro__name">
-                                <div class="intro__name-card rainbow-shadow">
-                                        <p class="intro__name--alex">ALEX</p>
-                                        <p class="intro__name--ckh">CHEE KAI HONG</p>
-                                </div>
-                        </div>
-                        <div class="intro__nav">
-                                <div class="intro__nav-card">
-                                        <h1 class="intro__nav-options">SKILLS<a href="#skills"
-                                                        class="intro__nav-options--overlay"
-                                                        style="background-color: var(--background--skills);">WOAH!</a>
-                                        </h1>
-                                        <h1 class="intro__nav-options">ABOUT ME<a
-                                                        href="https://www.linkedin.com/in/alex-chee-kai-hong/"
-                                                        class="intro__nav-options--overlay"
-                                                        style="background-color: var(--background--about-me);">HI!</a>
-                                        </h1>
-                                        <h1 class="intro__nav-options">PROJECTS<a href="#projects"
-                                                        class="intro__nav-options--overlay"
-                                                        style="background-color: var(--background--projects);">CHECK
-                                                        IT
-                                                        OUT!</a>
-                                        </h1>
-                                        <h1 class="intro__nav-options">CONTACT ME<a href="mailto:alexcheekh@gmail.com"
-                                                        class="intro__nav-options--overlay"
-                                                        style="background-color: var(--background--contact);">
-                                                        📞</a>
-                                        </h1>
-                                </div>
-                        </div>
+    <!-- ===== EXPERIENCE & EDUCATION ===== -->
+    <section class="s" id="experience">
+      <div class="wrap">
+        <div class="rule"></div>
+        <h2>Experience &amp; Education</h2>
+        <p class="lead">Work, study and leadership in one timeline.</p>
+        <div class="tl">
+          <div class="tl-item">
+            <span class="dot" role="img" aria-label="Work"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="3" y="7" width="18" height="13" rx="2" />
+                <path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18" /></svg
+            ></span>
+            <div class="group reveal">
+              <p class="tag">Feb 2026 – Present · Ernst &amp; Young</p>
+              <h3>Tech Consultant</h3>
+              <div class="proj">
+                <h4>MyCitra 2.0 · Internal corporate tax system</h4>
+                <ul>
+                  <li>
+                    Built full-stack features for an Asia Pacific tax platform
+                    serving 5,000+ companies and 200+ concurrent users,
+                    including authentication, role-based authorization, refresh
+                    tokens and CSRF protection.
+                  </li>
+                  <li>
+                    Replaced manual ZIP deployments with Azure DevOps CI/CD
+                    (about 28 hours a month saved) and cut report processing
+                    time by 65% by optimizing SQL Server stored procedures.
+                  </li>
+                </ul>
+                <div class="chips">
+                  <span class="chip">React</span><span class="chip">.NET</span
+                  ><span class="chip">SQL Server</span
+                  ><span class="chip">Azure</span
+                  ><span class="chip">Azure DevOps</span>
                 </div>
-        </section>
-
-        <section class="skills-section" id="skills">
-                <div class="skills-section--upper"></div>
-                <h1 class="skills-name">Chee Kai Hong</h1>
-                <div class="skills__background--outer scrollAnimated">
-                        <div class="skills__background--base">
-                                <div class="skills__background--star">
-                                        <video autoplay muted loop style="opacity: 0.1;">
-                                                <source src="static/Starry-Background.mp4" type="video/mp4">
-                                        </video>
-                                        <div class="skills__header">
-                                                <svg width="300" height="80">
-                                                        <polygon points="5,10 275,5 295,72 10,79" style="fill:white;" />
-                                                        <polygon points="10,15 270,8 290,70 10,78"
-                                                                style="fill:black;" />
-                                                </svg>
-                                                <h1 class="skills__header-tag1">AWeSomE</h1>
-                                        </div>
-                                </div>
-                        </div>
-                        <h1 class="skills__header-main">SKILLS</h1>
+              </div>
+              <div class="proj">
+                <h4>
+                  myTimex · Enterprise timesheet system for a national oil &amp;
+                  gas company
+                </h4>
+                <ul>
+                  <li>
+                    Balanced support and engineering, handling 120–150 tickets a
+                    month in a team of about 350, with root-cause analysis of
+                    data integrity and man-hour calculation issues.
+                  </li>
+                  <li>
+                    Moved calculation logic from C# to SQL Server stored
+                    procedures, fixing recurring crashes and timeouts and making
+                    timesheet posting more reliable.
+                  </li>
+                </ul>
+                <div class="chips">
+                  <span class="chip">.NET</span
+                  ><span class="chip">SQL Server</span
+                  ><span class="chip">MediatR</span
+                  ><span class="chip">Hangfire</span>
                 </div>
-                <div class="skills-marquee--outer scrollAnimated">
-                        <div class="skills-marquee" aria-hidden="true">
-                                <div class="skills-marquee--inner">
-                                        <a class="skills-icon" href="https://react.dev/"><svg height="75" width="100"
-                                                        class="hoverHighlight" enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg><img src="static/img/skills/skills-marque-react.svg"
-                                                        alt="React"></a>
-                                        <a class="skills-icon" href="https://svelte.dev/"><svg height="75" width="100"
-                                                        class="hoverHighlight" enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg> <img src="static/img/skills/skills-marque-svelte.svg"
-                                                        alt="Svelte"></a>
-                                        <a class="skills-icon" href="https://vuejs.org/"><svg height="75" width="100"
-                                                        class="hoverHighlight" enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg> <img src="static/img/skills/skills-marque-vue.svg"
-                                                        alt="React"></a>
-                                        <a class="skills-icon" href="https://angular.dev/"><svg height="75" width="100"
-                                                        class="hoverHighlight" enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg> <img src="static/img/skills/skills-marque-angular.svg"
-                                                        alt="Angular"></a>
-                                        <a class="skills-icon" href="https://www.typescriptlang.org/"> <svg height="75"
-                                                        width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg><img src="static/img/skills/skills-marque-typescript.svg"
-                                                        alt="Typescript"></a>
-                                        <a class="skills-icon"
-                                                href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><svg
-                                                        height="75" width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg> <img src="static/img/skills/skills-marque-javascript.svg"
-                                                        alt="Javascript"></a>
-                                        <a class="skills-icon" href="https://nodejs.org/en"><svg height="75" width="100"
-                                                        class="hoverHighlight" enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg> <img src="static/img/skills/skills-marque-nodejs.svg"
-                                                        alt="NodeJS"></a>
-                                        <a class="skills-icon" href="https://www.mongodb.com/"><svg height="75"
-                                                        width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg> <svg height="75" width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg><img src="static/img/skills/skills-marque-mongodb.svg"
-                                                        alt="MongoDB"></a>
-                                        <a class="skills-icon" href="https://firebase.google.com/"><svg height="75"
-                                                        width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg> <img src="static/img/skills/skills-marque-firebase.svg"
-                                                        alt="Firebase"></a>
-                                        <a class="skills-icon" href="https://www.postgresql.org/"> <svg height="75"
-                                                        width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg><img src="static/img/skills/skills-marque-postgresql.svg"
-                                                        alt="Postgresql"></a>
-                                        <a class="skills-icon" href="https://www.djangoproject.com/"> <svg height="75"
-                                                        width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg><img src="static/img/skills/skills-marque-django.svg"
-                                                        alt="Django"></a>
-                                        <a class="skills-icon" href="https://www.docker.com/"><svg height="75"
-                                                        width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg> <img src="static/img/skills/skills-marque-docker.svg"
-                                                        alt="Docker"></a>
-                                        <a class="skills-icon" href="https://www.java.com/en/"> <svg height="75"
-                                                        width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg><img src="static/img/skills/skills-marque-java.svg"
-                                                        alt="Java"></a>
-                                        <a class="skills-icon" href="https://www.python.org/"> <svg height="75"
-                                                        width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg><img src="static/img/skills/skills-marque-python.svg"
-                                                        alt="Python"></a>
-                                        <a class="skills-icon" href="https://git-scm.com/"><svg height="75" width="100"
-                                                        class="hoverHighlight" enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg> <img src="static/img/skills/skills-marque-git.svg" alt="Git"></a>
-                                        <a class="skills-icon" href="https://www.blender.org/"> <svg height="75"
-                                                        width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg><img src="static/img/skills/skills-marque-blender.svg"
-                                                        alt="Blender"></a>
-                                        <a class="skills-icon" href="https://www.figma.com/"><svg height="75"
-                                                        width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg> <img src="static/img/skills/skills-marque-figma.svg"
-                                                        alt="Figma"></a>
-                                        <!-- duplicate -->
-                                        <a class="skills-icon" href="https://react.dev/"><svg height="75" width="100"
-                                                        class="hoverHighlight" enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg><img src="static/img/skills/skills-marque-react.svg"
-                                                        alt="React"></a>
-                                        <a class="skills-icon" href="https://svelte.dev/"><svg height="75" width="100"
-                                                        class="hoverHighlight" enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg> <img src="static/img/skills/skills-marque-svelte.svg"
-                                                        alt="Svelte"></a>
-                                        <a class="skills-icon" href="https://vuejs.org/"><svg height="75" width="100"
-                                                        class="hoverHighlight" enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg> <img src="static/img/skills/skills-marque-vue.svg"
-                                                        alt="React"></a>
-                                        <a class="skills-icon" href="https://angular.dev/"><svg height="75" width="100"
-                                                        class="hoverHighlight" enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg> <img src="static/img/skills/skills-marque-angular.svg"
-                                                        alt="Angular"></a>
-                                        <a class="skills-icon" href="https://www.typescriptlang.org/"> <svg height="75"
-                                                        width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg><img src="static/img/skills/skills-marque-typescript.svg"
-                                                        alt="Typescript"></a>
-                                        <a class="skills-icon"
-                                                href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><svg
-                                                        height="75" width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg> <img src="static/img/skills/skills-marque-javascript.svg"
-                                                        alt="Javascript"></a>
-                                        <a class="skills-icon" href="https://nodejs.org/en"><svg height="75" width="100"
-                                                        class="hoverHighlight" enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg> <img src="static/img/skills/skills-marque-nodejs.svg"
-                                                        alt="NodeJS"></a>
-                                        <a class="skills-icon" href="https://www.mongodb.com/"><svg height="75"
-                                                        width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg> <svg height="75" width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg><img src="static/img/skills/skills-marque-mongodb.svg"
-                                                        alt="MongoDB"></a>
-                                        <a class="skills-icon" href="https://firebase.google.com/"><svg height="75"
-                                                        width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg> <img src="static/img/skills/skills-marque-firebase.svg"
-                                                        alt="Firebase"></a>
-                                        <a class="skills-icon" href="https://www.postgresql.org/"> <svg height="75"
-                                                        width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg><img src="static/img/skills/skills-marque-postgresql.svg"
-                                                        alt="Postgresql"></a>
-                                        <a class="skills-icon" href="https://www.djangoproject.com/"> <svg height="75"
-                                                        width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg><img src="static/img/skills/skills-marque-django.svg"
-                                                        alt="Django"></a>
-                                        <a class="skills-icon" href="https://www.docker.com/"><svg height="75"
-                                                        width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg> <img src="static/img/skills/skills-marque-docker.svg"
-                                                        alt="Docker"></a>
-                                        <a class="skills-icon" href="https://www.java.com/en/"> <svg height="75"
-                                                        width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg><img src="static/img/skills/skills-marque-java.svg"
-                                                        alt="Java"></a>
-                                        <a class="skills-icon" href="https://www.python.org/"> <svg height="75"
-                                                        width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg><img src="static/img/skills/skills-marque-python.svg"
-                                                        alt="Python"></a>
-                                        <a class="skills-icon" href="https://git-scm.com/"><svg height="75" width="100"
-                                                        class="hoverHighlight" enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg> <img src="static/img/skills/skills-marque-git.svg" alt="Git"></a>
-                                        <a class="skills-icon" href="https://www.blender.org/"> <svg height="75"
-                                                        width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg><img src="static/img/skills/skills-marque-blender.svg"
-                                                        alt="Blender"></a>
-                                        <a class="skills-icon" href="https://www.figma.com/"><svg height="75"
-                                                        width="100" class="hoverHighlight"
-                                                        enable-background="new 0 0 108.1 47">
-                                                        <polygon fill="var(--skills__icon--background)"
-                                                                points="17.3,10 105.1,0 68.8,45.6 24.3,39 " />
-                                                </svg> <img src="static/img/skills/skills-marque-figma.svg"
-                                                        alt="Figma"></a>
-                                </div>
-                        </div>
-                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tl-item">
+            <span class="dot" role="img" aria-label="Education"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M2 9l10-5 10 5-10 5z" />
+                <path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5M22 9v6" /></svg
+            ></span>
+            <div class="group reveal">
+              <p class="tag">Jan 2023 – Jan 2026 · Sunway University</p>
+              <h3>BSc (Hons) Computer Science</h3>
+              <p class="sub">
+                CGPA 3.82 · Full scholarship from the Jeffrey Cheah Foundation
+                and Star Education Fund
+              </p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <span class="dot" role="img" aria-label="Work"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="3" y="7" width="18" height="13" rx="2" />
+                <path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18" /></svg
+            ></span>
+            <div class="group reveal">
+              <p class="tag">Jan – Apr 2025 · Ernst &amp; Young</p>
+              <h3>Intern</h3>
+              <ul>
+                <li>
+                  Provided hypercare support and helped release new features for
+                  a national power and utilities application serving 14 million
+                  users.
+                </li>
+                <li>
+                  Ran load tests on key APIs to confirm scalability and
+                  performance.
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="tl-item">
+            <span class="dot" role="img" aria-label="Leadership"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="9" cy="8" r="3" />
+                <path d="M3 20v-1a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v1" />
+                <circle cx="17" cy="9" r="2.5" />
+                <path d="M17 14a4 4 0 0 1 4 4v2" /></svg
+            ></span>
+            <div class="group reveal">
+              <p class="tag">Apr 2023 – Apr 2024 · Sunway Tech Club</p>
+              <h3>Education Committee</h3>
+              <ul>
+                <li>Planned and hosted 10+ events with the committee.</li>
+                <li>
+                  Led a web development workshop series for 100+ participants.
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="tl-item">
+            <span class="dot" role="img" aria-label="Education"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M2 9l10-5 10 5-10 5z" />
+                <path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5M22 9v6" /></svg
+            ></span>
+            <div class="group reveal">
+              <p class="tag">
+                Aug 2020 – Aug 2022 · Kolej Tingkatan Enam Petaling Jaya
+              </p>
+              <h3>STPM</h3>
+              <p class="sub">CGPA 3.42</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <span class="dot" role="img" aria-label="Leadership"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="9" cy="8" r="3" />
+                <path d="M3 20v-1a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v1" />
+                <circle cx="17" cy="9" r="2.5" />
+                <path d="M17 14a4 4 0 0 1 4 4v2" /></svg
+            ></span>
+            <div class="group reveal">
+              <p class="tag">Aug 2018 – Jun 2019 · 104th Scouts</p>
+              <h3>Campfire Night Event Chairperson</h3>
+              <ul>
+                <li>
+                  Led a team that sold 400+ tickets and 500+ button badges,
+                  raising about RM 15,000.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== PROJECTS (filled in by js/projects.js) ===== -->
+    <section class="s" id="projects">
+      <div class="wrap">
+        <div class="rule"></div>
+        <h2>Projects</h2>
+        <p class="lead">
+          Pick a stage. Hackathon builds that turned into real products.
+        </p>
+        <div class="stages" id="stages"></div>
+        <div id="more"></div>
+      </div>
+    </section>
+    <!-- ===== ACHIEVEMENTS ===== -->
+    <section class="s" id="achievements">
+      <div class="wrap">
+        <div class="rule"></div>
+        <h2>Achievements</h2>
+        <p class="lead">
+          Hackathon placings, a CTF podium and Azure certifications.
+        </p>
+        <div class="badges">
+          <div class="group reveal">
+            <p class="tag">Jun 2024 · Taylor’s University</p>
+            <h3>1st Runner Up &amp; Best Pitch</h3>
+            <p class="sub">ImagineHack 2024 · PengYou</p>
+          </div>
+          <div class="group reveal">
+            <p class="tag">Oct 2024 · Sunway University</p>
+            <h3>2nd Runner Up</h3>
+            <p class="sub">SunCTF 2024</p>
+          </div>
+          <div class="group reveal">
+            <p class="tag">Apr 2024 · Universiti Sains Malaysia</p>
+            <h3>Top 15 Finalist</h3>
+            <p class="sub">Varsity Hackathon 2024 · BudgetBuddy</p>
+          </div>
+          <div class="group reveal">
+            <p class="tag">Jan 2024 · Monash University</p>
+            <h3>Top 10 Finalist</h3>
+            <p class="sub">KitaHack 2024 · AccessAbility</p>
+          </div>
+        </div>
+        <div class="group reveal" style="margin-top: 1.25rem">
+          <h3>Microsoft certifications</h3>
+          <div class="chips">
+            <span class="chip">AZ-104 Azure Administrator</span
+            ><span class="chip">AZ-900</span><span class="chip">DP-900</span
+            ><span class="chip">AI-900</span><span class="chip">SC-900</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== SKILLS (filled in by js/skills.js) ===== -->
+    <section class="s" id="skills">
+      <div class="wrap">
+        <div class="rule"></div>
+        <h2>Skills</h2>
+        <p class="lead">
+          Hover to pause the belts. Filter by area, or tap a skill to light up
+          everything I’ve used it with.
+        </p>
+        <div class="skillbox">
+          <div class="fx reveal" id="fx">
+            <button class="on" data-f="*">All</button
+            ><button data-f="f">Frontend</button
+            ><button data-f="b">Backend &amp; Data</button
+            ><button data-f="c">Cloud &amp; DevOps</button
+            ><button data-f="x">Creative</button>
+          </div>
+          <div class="belts reveal" id="belts"></div>
+          <div class="group info reveal" id="info">
+            <p>
+              Tap a skill to see where I’ve used it and what it connects to.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-                <div class="skills-content__background"> <video autoplay muted loop style="opacity: 0.1;">
-                                <source src=" static/Starry-Background.mp4" type="video/mp4">
+    <!-- ===== BEYOND CODE (replace the placeholders with real photos) ===== -->
+    <section class="s" id="beyond">
+      <div class="wrap">
+        <div class="rule"></div>
+        <h2>Beyond code</h2>
+        <p class="lead">
+          Fire spinning, 3D and motion: the creative side. (Photos to be added.)
+        </p>
+        <div class="gal">
+          <div class="group reveal">
+            <!-- Photo file: images/fire-spinning-1.jpg -->
+            <img
+              class="ph-image"
+              src="images/fire-spinning-1.jpg"
+              alt="Fire spinning performance"
+              loading="lazy"
+            />
+            <p class="sub">Caption goes here</p>
+          </div>
+          <div class="group reveal">
+            <!-- Photo file: images/fire-spinning-2.jpg -->
+            <div class="ph">Fire spinning photo</div>
+            <p class="sub">Caption goes here</p>
+          </div>
+          <div class="group reveal">
+            <!-- Photo file: images/fire-spinning-3.jpg -->
+            <img
+              class="ph-image"
+              src="images/fire-spinning-3.jpg"
+              alt="Fire spinning performance"
+              loading="lazy"
+            />
+            <p class="sub">Caption goes here</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== ABOUT  ===== -->
+    <section class="s" id="about">
+      <div class="wrap">
+        <!-- <div class="about">
+          <div class="photo reveal">
+            <img
+              src="images/about-profile.jpg"
+              alt="Portrait of Alex"
+              loading="lazy"
+            />
+          </div>
+          <div class="reveal">
+            <div class="rule"></div>
+            <h2>About me</h2>
+            <p>Hello</p>
+            <p>
+              Languages: English (native), Mandarin (native), Bahasa Malaysia
+              (conversational).
+            </p>
+          </div>
+        </div> -->
+      </div>
+    </section>
 
-                        </video>
-                        <div class="skills-content__background--extra scrollAnimated"></div>
-                </div>
-                <div class="skills-content scrollAnimated">
-                        <div class="skills-content--inner scrollAnimated">
-                                <div class="skills-content__listing">
-                                        <div class="skills-content__listing1">
-                                                <div class="skills-content__item">Django</div>
-                                                <div class="skills-content__item">Flask</div>
-                                                <div class="skills-content__item">NodeJS</div>
-                                                <div class="skills-content__item">Git</div>
-                                                <div class="skills-content__item">HTML</div>
-                                                <div class="skills-content__item">CSS</div>
-                                                <div class="skills-content__item">Javascript</div>
-                                                <div class="skills-content__item">Typescript</div>
-                                                <div class="skills-content__item">Python</div>
-                                                <div class="skills-content__item">Java</div>
-                                                <div class="skills-content__item">SQL</div>
-                                                <div class="skills-content__item">Docker</div>
-                                                <div class="skills-content__item">React</div>
-                                        </div>
-                                        <div class="skills-content__listing2">
-                                                <div class="skills-content__item">Photoshop</div>
-                                                <div class="skills-content__item">Premiere Pro</div>
-                                                <div class="skills-content__item">After Effects</div>
-                                                <div class="skills-content__item">Blender</div>
-                                                <div class="skills-content__item">Excel</div>
-                                                <div class="skills-content__item">Word</div>
-                                                <div class="skills-content__item">Powerpoint</div>
-                                                <div class="skills-content__item">Power BI</div>
-                                        </div>
-                                </div>
-                        </div>
-                        <div class="skills-content__listing3">
-                                <div class="skills-content__item">Languages</div>
-                                <div class="skills-content__item">English : Native</div>
-                                <div class="skills-content__item">Mandarin : Native</div>
-                                <div class="skills-content__item">Bahasa Malaysia : Conversational</div>
-                        </div>
-                </div>
-        </section>
-        <!-- <section class="about-me-section" id="about-me">
-                <div class="about-me--content">
-                        <div>Hello There! I'm Chee Kai Hong 👋.</div> <video class="about-me--Eunice" height="300px"
-                                autoplay muted loop>
-                                <source src="static/Eun1ce.mp4" type="video/mp4">
-                        </video>
-                </div>
+    <!-- ===== CONTACT ===== -->
+    <section class="s contact" id="contact">
+      <div class="wrap reveal">
+        <div class="rule"></div>
+        <h2>Let’s build something</h2>
+        <p class="lead">
+          Open to interesting projects, collaborations and conversations.
+        </p>
+        <a class="mail grad" href="mailto:alexcheekh@gmail.com"
+          >alexcheekh@gmail.com</a
+        >
+        <div class="btns">
+          <a class="btn" href="https://www.linkedin.com/in/alex-chee-kai-hong/"
+            >LinkedIn</a
+          ><a class="btn" href="#">GitHub</a
+          ><a class="btn primary" href="#">Download résumé</a>
+        </div>
+      </div>
+    </section>
+    <!-- ===== PLANET SCENE (js/planet.js) ===== -->
+    <section
+      id="surface"
+      aria-label="Interactive pixel landscape with contact signposts"
+    >
+      <div class="hint">
+        <h3>You made it to the surface</h3>
+        The world spins as you walk: A / D or ← →, jump with W or Space, press E
+        at a sign.<br />On mobile, hold the left or right side of the screen, or
+        use the buttons.
+      </div>
+      <canvas id="land" aria-hidden="true"></canvas>
+      <a class="sign" href="mailto:alexcheekh@gmail.com">Email</a
+      ><a
+        class="sign"
+        href="https://www.linkedin.com/in/alex-chee-kai-hong/"
+        target="_blank"
+        rel="noopener"
+        >LinkedIn</a
+      ><a class="sign" href="#">GitHub</a><a class="sign" href="#">Résumé</a>
+      <div class="pad">
+        <div>
+          <button data-k="l" aria-label="Move left">◀</button
+          ><button data-k="r" aria-label="Move right">▶</button>
+        </div>
+        <button data-k="j" aria-label="Jump">▲</button>
+      </div>
+    </section>
 
-
-        </section> -->
-        <section class="projects-section" id="projects">
-                <div class="projects--content">
-
-                        <a class="projects--card" href="https://pengyou.spimy.dev/">
-                                <div class="projects--card-grid">
-                                        <div></div>
-                                        <div></div>
-                                        <div></div>
-                                        <div></div>
-                                        <div></div>
-                                        <div></div>
-                                        <div></div>
-                                        <div></div>
-                                        <div></div>
-                                </div>
-                                <div class="projects--card-content">
-                                        <div class="projects--card-img" id="projects--card-Pengyou"></div>
-                                        <div class="projects--card-description">
-                                                <h1>PengYou</h1>
-                                                <p>Solution project for ImagineHack 2024, A platform targetting the
-                                                        people that are
-                                                        interested in improving their financial situation.</p>
-                                                <label>Technology used : SvelteKit, Tailwind, TypeScript, MongoDB
-                                                </label>
-                                        </div>
-                                </div>
-                        </a>
-
-                        <a class="projects--card" href="https://budgetbuddy-six.vercel.app/">
-                                <div class="projects--card-grid">
-                                        <div></div>
-                                        <div></div>
-                                        <div></div>
-                                        <div></div>
-                                        <div></div>
-                                        <div></div>
-                                        <div></div>
-                                        <div></div>
-                                        <div></div>
-                                </div>
-                                <div class="projects--card-content">
-                                        <div class="projects--card-img" id="projects--card-BudgetBuddy"></div>
-                                        <div class="projects--card-description">
-                                                <h1>BudgetBuddy</h1>
-                                                <p>BudgetBuddy, your ultimate financial companion! A budgeting webapp
-                                                        made for VarsityHack 2024</p>
-                                                <label>Technology used : SvelteKit, Tailwind, TypeScript, Supabase
-                                                        (Postgresql)</label>
-                                        </div>
-                                </div>
-                        </a>
-
-                        <a class="projects--card" href="https://accessability.app/">
-                                <div class="projects--card-grid">
-                                        <div></div>
-                                        <div></div>
-                                        <div></div>
-                                        <div></div>
-                                        <div></div>
-                                        <div></div>
-                                        <div></div>
-                                        <div></div>
-                                        <div></div>
-                                </div>
-                                <div class="projects--card-content">
-                                        <div class="projects--card-img" id="projects--card-AccessAbility"></div>
-                                        <div class="projects--card-description">
-                                                <h1>AccessAbility</h1>
-                                                <p>A platform targetting the disabled community. AccessAbility is a
-                                                        solution project for KitaHack 2024 & Google Solution Challenge
-                                                        2024 by Team Yams.</p>
-                                                <label>Technology used : SvelteKit, Tailwind, TypeScript, Supabase
-                                                        (Postgresql)</label>
-                                        </div>
-                                </div>
-                        </a>
-                </div>
-                <div class="projects--pengyou"></div>
-        </section>
-        <!-- <section class="contact-section" id="contact-me">
-                test
-        </section> -->
-</body>
-<script src="script.js"></script>
-
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="data/projects.js"></script>
+    <script src="data/skills.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/hero-3d.js"></script>
+    <script src="js/planet.js"></script>
+    <script src="js/projects.js"></script>
+    <script src="js/skills.js"></script>
+  </body>
 </html>
